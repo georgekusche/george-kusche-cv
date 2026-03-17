@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <header>
+        <h1>{{ name }}</h1>
+        <h2>{{ title }}</h2>
+        <p>{{ contact }}</p>
+    </header>
+
+    <section>
+        <h3>Profile</h3>
+        <p>{{ summary }}</p>
+    </section>
+
+    <section>
+        <h3>Professional Experience</h3>
+        {% for job in experience %}
+        <div class="job">
+            <div class="job-header">
+                <strong>{{ job.role }}</strong>, {{ job.company }}
+                <span class="dates">{{ job.dates }}</span>
+            </div>
+            <ul>
+                {% for bullet in job.bullets %}
+                <li>{{ bullet }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% endfor %}
+    </section>
+
+    <section>
+        <h3>Education</h3>
+        {% for edu in education %}
+        <div class="job">
+            <div class="job-header">
+                <strong>{{ edu.degree }}</strong>, {{ edu.institution }}
+                <span class="dates">{{ edu.dates }}</span>
+            </div>
+            <p style="margin-top: 5px; font-size: 0.9em;">{{ edu.details }}</p>
+        </div>
+        {% endfor %}
+    </section>
+
+    <section>
+        <h3>Certifications & Additional Education</h3>
+        <ul>
+            {% for cert in certifications %}
+            <li>{{ cert }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section>
+        <h3>Skills & Hobbies</h3>
+        <p><strong>Technical Skills:</strong> {{ skills | join(', ') }}</p>
+        <p><strong>Hobbies:</strong> {{ hobbies | join(', ') }}</p>
+    </section>
+</body>
+</html>

@@ -1,0 +1,70 @@
+{
+    "name": "George Kusche ",
+    "title": "Data Scientist ",
+    "contact": "067 407 5151  | George980806@gmail.com | https://www.linkedin.com/in/george-kusche-1a9b4a1b2/ ",
+    "summary": "Well balanced individual with a passion for Actuarial Science, Data Science and Statistics. I believe that combining my strong Mathematics background with excellent work ethic and leadership stemming from my sport background will lead to success in my professional career.",
+    "skills": ["SQL", "Excel", "R", "Python", "VBA", "SAS", "Earnix", "Machine Learning", "Forecasting"],
+    "experience": [
+        {
+            "role": "Data Scientist",
+            "company": "Pepkor Lifestyle",
+            "dates": "September 2025 - Present",
+            "bullets": [
+                "Newly appointed Data Scientist role. I am responsible for retail demand forecasting and site profitability prediction."
+            ]
+        },
+        {
+            "role": "Data Scientist",
+            "company": "AfriForum ",
+            "dates": "April 2024 - August 2025",
+            "bullets": [
+                "In control of our organization's data infrastructure; implement ML models to predict cancellations, future contributions and forecast our budget for the upcoming fiscal years.",
+                "Save the organization money by automating tasks such as identifying the right amount to pay our various call centers according to our current business rules.",
+                "Work in SQL, Excel, Python and VBA."
+            ]
+        },
+        {
+            "role": "Junior Actuarial Analyst",
+            "company": "Telesure Investment Holdings (PTY) LTD",
+            "dates": "July 2023 - March 2024 ",
+            "bullets": [
+                "Responsible for fitting demand GLM models and ensuring the models track by comparing our predictions to the observed data.",
+                "Did daily data analysis, in SAS, to make sense of the data we receive daily and find ways to automate many manual monitoring tasks.",
+                "Gained experience in Earnix."
+            ]
+        },
+        {
+            "role": "Professional Athlete (part-time) - Road Running",
+            "company": "Nedbank Running Club ",
+            "dates": "June 2024 - Current",
+            "bullets": [
+                "Notable achievements include 12th place debut at the 2025 Comrades Marathon in a time of 5h41m.",
+                "2:13 Marathon time at the 2026 Peninsula Marathon (First place)."
+            ]
+        }
+    ],
+    "education": [
+        {
+            "degree": "Master of Science in Statistics ",
+            "institution": "Northern Arizona University ",
+            "dates": "August 2021 - May 2023 ",
+            "details": "I graduated with a 3.6 cumulative GPA (Cum Laude) whilst competing for the NAU Cross-Country / Track & Field team, winning two Cross-Country NCAA D1 Team titles as a scoring runner."
+        },
+        {
+            "degree": "Bachelor of Science in Actuarial Science ",
+            "institution": "University of Nebraska-Lincoln ",
+            "dates": "August 2018 - May 2021",
+            "details": "I graduated with a 3.77 cumulative GPA (Magna Cum Laude) whilst competing for UNL's Track & Field / Cross-Country. I was the first Nebraska athlete ever to break the 4-minute mile barrier."
+        }
+    ],
+    "certifications": [
+        "SAS Certified Specialist: Forecasting and Optimization Using SAS Viya",
+        "SAS Certified Specialist: Machine Learning Using SAS Viya",
+        "Technical (TASSA) member of the Actuarial Society of South Africa. Passed the following exams on the first attempt : A111 (Top Achiever 2023). A112, A113, A211, A212 , A213, A214, N111 & N211."
+    ],
+    "hobbies": [
+        "Competitive Road Running ",
+        "Family/friends",
+        "Piano"
+    ]
+}
